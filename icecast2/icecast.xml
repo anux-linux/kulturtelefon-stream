@@ -127,7 +127,7 @@
          like alternative usernames or passwords
     -->
 
-    <include dir="/etc/icecast2/mounts"/>
+    <include dir="/etc/icecast2/mounts/"/>
     <!-- Default settings for all mounts that don't have a specific <mount type="normal">.
     -->
     <!--
